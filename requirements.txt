@@ -1,9 +1,16 @@
 langchain
 langchain-community
 langchain-anthropic
+langchain-voyageai
+langchain-text-splitters
+langchain-core
 chromadb
 fastapi
 uvicorn
 streamlit
 pypdf
 python-dotenv
+voyageai
+aiolimiter
+ffmpeg-python
+future
