@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-anthropic
+chromadb
+fastapi
+uvicorn
+streamlit
+pypdf
+python-dotenv
